@@ -1,0 +1,612 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F6F5FC;
+    color: #252344;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    background: #17143D;
+    color: white;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 45px;
+}
+
+.brand-icon {
+    background: linear-gradient(135deg, #BB63FF, #5B58EB);
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.brand h2 {
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.brand p {
+    font-size: 10px;
+    color: #B9B6D6;
+    margin-top: 4px;
+}
+
+.menu-title {
+    font-size: 10px;
+    color: #9692BD;
+    letter-spacing: 1.5px;
+    margin: 15px 10px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 14px;
+    margin-bottom: 7px;
+    text-decoration: none;
+    color: #D0CDE7;
+    border-radius: 9px;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.menu span {
+    font-size: 18px;
+}
+
+.menu:hover,
+.menu.active {
+    background: linear-gradient(90deg, #6961E9, #8C62E9);
+    color: white;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    padding: 15px 10px 0;
+    border-top: 1px solid #39355F;
+    color: #C2BEDD;
+    font-size: 11px;
+}
+
+.sidebar-bottom small {
+    display: block;
+    margin-top: 5px;
+    color: #8580AB;
+}
+
+/* KONTEN */
+.main-content {
+    flex: 1;
+    padding: 30px 35px;
+    min-width: 0;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.topbar h2 {
+    font-size: 23px;
+}
+
+.topbar p {
+    color: #85839A;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.admin {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-avatar {
+    width: 40px;
+    height: 40px;
+    background: #E9DDFB;
+    color: #6949B7;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.admin strong {
+    display: block;
+    font-size: 13px;
+}
+
+.admin small {
+    color: #88869C;
+    font-size: 11px;
+}
+
+/* SAPAAN */
+.welcome {
+    background: linear-gradient(115deg, #5145C8, #9362DF);
+    color: white;
+    padding: 30px;
+    border-radius: 17px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.welcome-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    opacity: 0.8;
+    margin-bottom: 12px;
+}
+
+.welcome h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.welcome p:last-child {
+    font-size: 13px;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+.welcome-decoration {
+    font-size: 85px;
+    color: #FFFFFF;
+    opacity: 0.2;
+    padding-right: 25px;
+}
+
+/* BAGIAN KONTEN */
+.section {
+    margin-bottom: 25px;
+}
+
+.section-heading {
+    margin-bottom: 17px;
+}
+
+.section-heading h3 {
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.section-heading p {
+    font-size: 12px;
+    color: #89869E;
+}
+
+/* KARTU RINGKASAN */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+}
+
+.stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 13px;
+    border: 1px solid #EEECF6;
+    box-shadow: 0 3px 12px rgba(40, 30, 90, 0.03);
+}
+
+.stat-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    margin-bottom: 17px;
+}
+
+.purple {
+    background: #EEE9FF;
+    color: #7654D8;
+}
+
+.blue {
+    background: #E5EEFF;
+    color: #4777D9;
+}
+
+.pink {
+    background: #FCE8F5;
+    color: #D45AAB;
+}
+
+.cyan {
+    background: #E2F8FA;
+    color: #329CA8;
+}
+
+.stat-card p {
+    color: #77748D;
+    font-size: 12px;
+}
+
+.stat-card h2 {
+    font-size: 25px;
+    margin: 9px 0;
+    color: #282449;
+}
+
+.stat-card small {
+    color: #A09DAF;
+    font-size: 10px;
+}
+
+/* PEMBAYARAN */
+.income-card {
+    background: #FFFFFF;
+    border: 1px solid #EEECF6;
+    border-radius: 13px;
+    padding: 23px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.income-card p {
+    color: #77748D;
+    font-size: 12px;
+}
+
+.income-card h2 {
+    font-size: 25px;
+    color: #5B58EB;
+    margin: 10px 0;
+}
+
+.income-card small {
+    font-size: 11px;
+    color: #9693A8;
+}
+
+.income-icon {
+    background: #EEE9FF;
+    color: #7259D5;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+/* KALENDER */
+.calendar-placeholder {
+    background: white;
+    border: 1px dashed #CFC9E8;
+    border-radius: 13px;
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.calendar-symbol {
+    font-size: 38px;
+    color: #8170D8;
+    margin-bottom: 12px;
+}
+
+.calendar-placeholder h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.calendar-placeholder p {
+    max-width: 420px;
+    font-size: 12px;
+    line-height: 1.7;
+    color: #89869E;
+}
+
+footer {
+    text-align: center;
+    color: #A09DAF;
+    font-size: 11px;
+    padding: 25px 0 5px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .main-content {
+        padding: 22px 15px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome h1 {
+        font-size: 23px;
+    }
+}
+
+
+/* HALAMAN DATA TAMU */
+
+.table-card {
+    background: white;
+    border: 1px solid #EEECF6;
+    border-radius: 13px;
+    overflow: hidden;
+}
+
+.table-top {
+    padding: 20px;
+    border-bottom: 1px solid #F0EEF6;
+}
+
+.table-top strong {
+    font-size: 14px;
+}
+
+.table-top p {
+    color: #89869E;
+    font-size: 11px;
+    margin-top: 6px;
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    background: #F8F7FC;
+    color: #77748D;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 15px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 15px;
+    font-size: 12px;
+    color: #514F68;
+    border-bottom: 1px solid #F0EEF6;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+td strong {
+    color: #292644;
+}
+
+.empty-data {
+    text-align: center;
+    color: #9995AA;
+    padding: 35px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #6555D8;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+
+/* FORM TAMBAH TAMU */
+
+.form-card {
+    background: white;
+    border: 1px solid #EEECF6;
+    border-radius: 14px;
+    padding: 25px;
+    max-width: 750px;
+}
+
+.form-heading {
+    margin-bottom: 25px;
+}
+
+.form-heading h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.form-heading p {
+    color: #89869E;
+    font-size: 12px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 9px;
+    color: #383550;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #E5E2EF;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: #383550;
+    outline: none;
+    background: white;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #7770E8;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.cancel-button,
+.save-button {
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 12px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.cancel-button {
+    border: 1px solid #DDD9EA;
+    color: #66627D;
+    background: white;
+}
+
+.save-button {
+    border: none;
+    background: #5B58EB;
+    color: white;
+}
+
+.save-button:hover {
+    background: #4642C9;
+}
+
+.message {
+    padding: 13px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+.message.error {
+    background: #FCEBEC;
+    color: #B53C48;
+}
+
+.table-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+
+/* TOMBOL AKSI DATA TAMU */
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.action-buttons form {
+    margin: 0;
+}
+
+.edit-button,
+.delete-button {
+    padding: 7px 11px;
+    border-radius: 6px;
+    font-size: 11px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.edit-button {
+    background: #EEE9FF;
+    color: #6551C7;
+}
+
+.delete-button {
+    border: none;
+    background: #FCEBEC;
+    color: #C24D59;
+}
+
+.edit-button:hover {
+    background: #DDD5FF;
+}
+
+.delete-button:hover {
+    background: #F8D9DC;
+}
